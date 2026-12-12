@@ -1017,3 +1017,8 @@ i.mmd{background:#141414}i.mmn{background:#fff;border:2.5px solid var(--mink,#14
 .intro.on .t4{transition-delay:.28s}
 @media (max-width:760px){.t4{left:22.5%;top:27.2%;font-size:2.75cqw}}
 @media (max-width:760px){.t4{left:10%;font-size:2.4cqw}}
+/* 인트로 수업·조원: 왼쪽 위, Pretendard SemiBold, 자간 -4% */
+.t4{left:9.3%;top:8%;font-family:"PretendardCredit","Pretendard",system-ui,sans-serif;font-weight:600;letter-spacing:-.04em;font-size:1.2cqw;color:#141414;transform:translateX(0);translate:0 -2cqh}
+.intro.on .t4{translate:0 0;transition:opacity .6s .3s,translate .8s .3s var(--ease)}
+@media (max-width:760px){.t4{left:6%;top:5%;font-size:2.7cqw}}
+@media (max-width:760px){.t4{top:2.6%}}

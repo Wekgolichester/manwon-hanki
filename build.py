@@ -53,6 +53,10 @@ miss=''.join(sorted(c for c in missing if not c.isspace()))
 if miss:
     b,_=sub('../site/node_modules/pretendard/dist/web/variable/woff2/PretendardVariable.woff2',miss)
     faces+=f"@font-face{{font-family:'Pretendard';src:url({b64(b,'font/woff2')}) format('woff2');font-weight:100 900}}"
+# 인트로 수업·조원 줄: Pretendard SemiBold로 그 줄 글자만
+cred=''.join(sorted(set(re.search(r'class="t4">([^<]*)<',h).group(1))))
+b,_=sub('../site/node_modules/pretendard/dist/web/variable/woff2/PretendardVariable.woff2',cred)
+faces+=f"@font-face{{font-family:'PretendardCredit';src:url({b64(b,'font/woff2')}) format('woff2');font-weight:100 900}}"
 css=css.replace('/*FONTS*/',faces,1)
 libs=P('node_modules/d3/dist/d3.min.js').read_text()+'\n'+P('node_modules/topojson-client/dist/topojson-client.min.js').read_text()
 for k,v in [('/*CSS*/',css),('/*LIBS*/',libs),('/*DATA*/',data),('/*TOPO*/',P('seoul.json').read_text()),('/*IMG*/',json.dumps(img)),('/*APP*/',app)]:

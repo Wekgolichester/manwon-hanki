@@ -36,6 +36,6 @@ python3 build_data.py data/표본_익명.csv data.json data   # 요약값 다시
 python3 build.py                                          # dist/index.html 생성
 ```
 
-- `build.py`는 `fonts/`(HS활공굴림 Regular·Bold, SUIT)를 읽습니다. 글꼴 파일은 라이선스 때문에 저장소에 넣지 않았으니, 직접 받아서 `fonts/`에 넣어 주세요.
+- `build.py`는 `fonts/`(HS활공굴림 Regular·Bold, SUIT)와 Pretendard(npm pretendard)를 읽습니다. 글꼴 파일은 라이선스 때문에 저장소에 넣지 않았으니, 직접 받아서 `fonts/`에 넣어 주세요.
 - 익명 표본으로 다시 계산하면 수집 화면의 '중구 짜장면 예시' 메뉴명만 비어 나오고, 나머지 수치는 `site_data.json`과 같습니다.
 - `src/`: 화면 HTML·CSS·JS 원본, `assets/`: 메뉴 일러스트, `seoul.json`: 자치구 경계(TopoJSON)
