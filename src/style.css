@@ -1007,3 +1007,9 @@ i.mmd{background:#141414}i.mmn{background:#fff;border:2.5px solid var(--mink,#14
 .q2def p{margin:0;font-family:"SUIT","Pretendard",system-ui,sans-serif;font-weight:700;font-size:11.5px;line-height:1.55;color:#6F6B65}
 .q2def b{color:#141414}
 @media (max-width:900px){.q2def{grid-template-columns:1fr}.d-seoul .sv-row{grid-template-columns:1fr}.d-seoul .sv-stats{grid-template-columns:1fr 1.3fr 1fr}}
+/* 인트로: 수업 이름·조원 */
+.t3,.t4{left:20.4%;font-size:1.7cqw;font-weight:400;color:#4A4743;letter-spacing:-.01em}
+.t3{top:48.2%}.t4{top:51.4%}
+.intro.on .t3{transition-delay:.28s}.intro.on .t4{transition-delay:.34s}
+.t3{top:49%}.t4{top:52.2%}
+@media (max-width:760px){.t3,.t4{left:22.5%;font-size:3.7cqw}.t3{top:26.6%}.t4{top:28.9%}}
