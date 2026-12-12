@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>같은 만 원, 다른 한 끼</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+
+<!-- ============ 인트로 ============ -->
+<section class="screen intro" id="intro" aria-label="같은 만 원, 다른 한 끼">
+  <div class="stage">
+    <div class="rect r-kim"></div><div class="rect r-agl"></div><div class="rect r-jja"></div>
+    <div class="clip clip-top"><div class="food f-kim"><img alt="" data-img="kimchi"></div></div>
+    <div class="clip clip-bot">
+      <div class="food f-agl"><img alt="" data-img="aglio"></div>
+      <div class="food f-jja"><img alt="" data-img="jjajang"></div>
+    </div>
+    <h1 class="title">
+      <span class="t0">서울에서</span>
+      <span class="t1">같은 만 원,</span>
+      <span class="t2">다른 한 끼</span>
+    </h1>
+    <div class="bill b1"><img alt="" data-img="bill"></div>
+    <div class="bill b2"><img alt="" data-img="bill"></div>
+    <div class="bill b3"><img alt="" data-img="bill"></div>
+    <div class="bill b4"><img alt="" data-img="bill"></div>
+    <div class="bill b5"><img alt="" data-img="bill"></div>
+  </div>
+  <p class="scroll-hint" aria-hidden="true">스크롤 ↓</p>
+</section>
+
+<!-- ============ 1-1 요즘 점심 ============ -->
+<section class="screen p11" aria-label="요즘 점심, 만 원으로 먹을 수 있나요?">
+  <div class="wrap">
+    <h2 class="mask big"><span class="ln">요즘 점심, <mark class="hl">만 원</mark>으로</span><span class="ln">먹을 수 있나요?</span></h2>
+    <p class="mask body"><span class="ln">외식물가의 상승세가 지속되는 요즈음,</span><span class="ln">밖에서 가벼운 한 끼를 사 먹는 것도 소비자에게는 큰 부담이 되고 있습니다.</span></p>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+</section>
+
+<!-- ============ 1-2 외식물가 ============ -->
+<section class="screen p12" aria-label="외식물가 상승">
+  <div class="rise"></div>
+  <img class="arrow a1" alt="" data-img="arrow"><img class="arrow a2" alt="" data-img="arrow">
+  <div class="wrap">
+    <a class="news" href="https://www.m-i.kr/news/articleView.html?idxno=2022037" target="_blank" rel="noopener"><img alt="매일일보 기사 화면: 외식물가 상승세 지속…가격은 올리고 양은 줄이고" data-img="news"></a>
+    <p class="mask mid"><span class="ln">올해 10월 외식물가는 1년 전보다 2.9% 올라,</span><span class="ln">전체 물가보다도 빠르게 올랐습니다.</span></p>
+  </div>
+</section>
+
+<!-- ============ 1-3 파스타 2만 원 ============ -->
+<section class="screen p13" aria-label="동네에 따라 가격이 다를까">
+  <div class="wrap">
+    <p class="mask mid"><span class="ln">특히 강남구나 서초구 같은 동네에 가면</span><span class="ln">알리오올리오 한 접시가 2만 원을 훌쩍 넘는 가게도 있습니다.</span></p>
+    <p class="mask mid gap"><span class="ln">같은 메뉴라도 동네에 따라 가격은 달라지는 걸까요?</span><span class="ln">그래서 동네별 한 끼 가격을 비교해 보기로 했습니다.</span></p>
+    <div class="plate">
+      <img alt="" data-img="aglio-up">
+      <svg class="spark s1" viewBox="0 0 40 70" aria-hidden="true"><path d="M20 2C22 26 24 32 38 35 24 38 22 44 20 68 18 44 16 38 2 35 16 32 18 26 20 2Z"/></svg>
+      <svg class="spark s2" viewBox="0 0 40 70" aria-hidden="true"><path d="M20 2C22 26 24 32 38 35 24 38 22 44 20 68 18 44 16 38 2 35 16 32 18 26 20 2Z"/></svg>
+      <svg class="spark s3" viewBox="0 0 40 70" aria-hidden="true"><path d="M20 2C22 26 24 32 38 35 24 38 22 44 20 68 18 44 16 38 2 35 16 32 18 26 20 2Z"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 1-4 세 메뉴 ============ -->
+<section class="screen p14" aria-label="비교 메뉴 선정">
+  <div class="wrap">
+    <p class="mask mid"><span class="ln">비교군이 되는 메뉴를 선정하고 서울 25개 구의 가격 데이터를 모아</span><span class="ln">실제 지도 위에 시각화하여 비교했습니다.</span></p>
+    <p class="mask mid gap"><span class="ln">이때 비교군이 되는 메뉴들은 한식, 중식, 양식에서</span><span class="ln">가장 기본이 되는 김치찌개, 짜장면, 알리오올리오로 선정했습니다.</span></p>
+    <div class="trio" id="trio">
+      <figure class="card c-kim"><img alt="" data-img="card-kimchi"><figcaption>한식</figcaption></figure>
+      <figure class="card c-jja"><img alt="" data-img="card-jjajang"><figcaption>중식</figcaption></figure>
+      <figure class="card c-agl"><img alt="" data-img="card-aglio"><figcaption>양식</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 질문 세 개 ============ -->
+<section class="screen data d-q" id="secQ" aria-label="세 가지 질문">
+  <div class="dwrap">
+    <div class="dhead"><p class="eyebrow">이 페이지가 답하는 질문</p><h2 class="qh">그래서 세 가지를<br>알아봤습니다.</h2></div>
+    <div class="qcards">
+      <div class="qcard"><p class="qn">Q1</p><p class="qq">동네마다<br>값이 다를까?</p><p class="qt">25개 구의 메뉴별 가운데 값 비교</p></div>
+      <div class="qcard"><p class="qn">Q2</p><p class="qq">직장인·방문객이 많은 동네일수록<br>비쌀까?</p><p class="qt">직장가 지표·핫플 지표와 가격 비교</p></div>
+      <div class="qcard"><p class="qn">Q3</p><p class="qq">만 원이면<br>어디서든 먹을 수 있을까?</p><p class="qt">구별 만 원 이하 가게 비율</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 1-5 수집 (스크롤 따라 탭 전환) ============ -->
+<section class="screen p15 tall" id="p15" aria-label="어떻게 모았나">
+  <i class="snap-pt" style="top:0"></i><i class="snap-pt" style="top:100svh"></i>
+  <div class="sticky">
+    <div class="wrap">
+      <p class="mask mid"><span class="ln">음식점 수집은 서울시 일반음식점 인허가 정보의 업태구분을 통해 진행했습니다.</span><span class="ln">김치찌개는 한식, 짜장면은 중국식, 알리오올리오는 기타/경양식에</span><span class="ln">해당하는 가게를 대상으로 네이버 지도에서 크롤링했습니다.</span></p>
+      <div class="desk" id="desk">
+        <div class="win dw dw-x">
+          <div class="wbar"><b></b><b></b><b></b><span>서울시 일반음식점 인허가 정보</span></div>
+          <div class="xl-head"><span>사업장명</span><span>업태구분명</span><span>지번주소</span><span>영업상태</span></div>
+          <div class="xl-body" id="xlRows"></div>
+        </div>
+        <div class="win dw dw-n">
+          <div class="wbar"><b></b><b></b><b></b><span>네이버 지도</span></div>
+          <div class="nv">
+            <nav class="nv-rail"><em>N</em><span class="on"><i>⬤</i>지도 홈</span><span class=""><i>↱</i>길찾기</span><span class=""><i>▭</i>버스</span><span class=""><i>▣</i>지하철</span><span class=""><i>★</i>저장</span></nav>
+            <div class="nv-side">
+              <div class="nv-search"><span class="mg">⌕</span>짜장면<span class="x">✕</span></div>
+              <div class="nv-chips"><span>영업중</span><span>예약</span><span>쿠폰</span><span>포장주문</span></div>
+              <div class="nv-list" id="nvList"></div>
+            </div>
+            <div class="nv-map"><svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="600" height="460" fill="#F2F1EE"/>
+<path d="M0 60L600 20M0 160L600 120M0 280L600 250M0 390L600 360M70 0L40 460M190 0L170 460M330 0L320 460M470 0L480 460M560 0L590 460" stroke="#fff" stroke-width="5"/>
+<path d="M0 105L600 70M0 225L600 195M0 335L600 305M130 0L110 460M260 0L245 460M400 0L400 460" stroke="#fff" stroke-width="2.5"/>
+<ellipse cx="120" cy="300" rx="70" ry="45" fill="#DCEBD3"/><ellipse cx="470" cy="420" rx="110" ry="50" fill="#DCEBD3"/><ellipse cx="350" cy="90" rx="60" ry="35" fill="#DCEBD3"/>
+<path d="M380 460C420 400 500 380 600 330" stroke="#F2C17D" stroke-width="12" fill="none"/>
+<path d="M0 190C120 175 220 170 300 200S480 260 600 240" stroke="#3DB34A" stroke-width="3.5" fill="none"/>
+<circle cx="90" cy="180" r="6" fill="#fff" stroke="#3DB34A" stroke-width="3"/><circle cx="300" cy="200" r="6" fill="#fff" stroke="#3DB34A" stroke-width="3"/><circle cx="520" cy="248" r="6" fill="#fff" stroke="#3DB34A" stroke-width="3"/>
+<text x="300" y="224" text-anchor="middle" font-size="12" fill="#333">○○역</text><text x="520" y="272" text-anchor="middle" font-size="12" fill="#333">△△역</text>
+<text x="210" y="120" font-size="20" fill="#A09C95" font-weight="700">○○동</text><text x="420" y="160" font-size="20" fill="#A09C95" font-weight="700">△△동</text>
+<circle cx="160" cy="240" r="5" fill="#E8553E" stroke="#fff" stroke-width="1.5"/><circle cx="255" cy="160" r="5" fill="#E8553E" stroke="#fff" stroke-width="1.5"/><circle cx="345" cy="280" r="5" fill="#E8553E" stroke="#fff" stroke-width="1.5"/><circle cx="440" cy="215" r="5" fill="#E8553E" stroke="#fff" stroke-width="1.5"/><circle cx="205" cy="330" r="5" fill="#E8553E" stroke="#fff" stroke-width="1.5"/><circle cx="500" cy="190" r="5" fill="#E8553E" stroke="#fff" stroke-width="1.5"/>
+<g transform="translate(150 120)"><circle r="15" fill="#E8553E" stroke="#fff" stroke-width="3"/><path d="M-4 -7v6M-1 -7v6M-4 -1h3M-2.5 -1v9M4 -7c-3 2-3 6 0 7v8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/><text y="32" text-anchor="middle" font-size="13" font-weight="700" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke">○○반점</text></g><g transform="translate(390 140)"><circle r="15" fill="#E8553E" stroke="#fff" stroke-width="3"/><path d="M-4 -7v6M-1 -7v6M-4 -1h3M-2.5 -1v9M4 -7c-3 2-3 6 0 7v8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/><text y="32" text-anchor="middle" font-size="13" font-weight="700" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke">△△루</text></g><g transform="translate(250 270)"><circle r="15" fill="#E8553E" stroke="#fff" stroke-width="3"/><path d="M-4 -7v6M-1 -7v6M-4 -1h3M-2.5 -1v9M4 -7c-3 2-3 6 0 7v8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/><text y="32" text-anchor="middle" font-size="13" font-weight="700" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke">□□각</text></g><g transform="translate(470 300)"><circle r="15" fill="#E8553E" stroke="#fff" stroke-width="3"/><path d="M-4 -7v6M-1 -7v6M-4 -1h3M-2.5 -1v9M4 -7c-3 2-3 6 0 7v8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/><text y="32" text-anchor="middle" font-size="13" font-weight="700" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke">◇◇성</text></g>
+</svg><div class="nv-top"><span>🍴 음식점</span><span>카페</span><span>팝업스토어</span><span>쿠폰</span></div></div>
+          </div>
+        </div>
+        <span class="ex">예시 화면</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 1-5b 정제·추첨 ============ -->
+<section class="screen p16" id="p16" aria-label="정제와 추첨">
+  <div class="wrap">
+    <p class="mask mid"><span class="ln">모인 메뉴 2,933개 가운데 ‘세트’, ‘2인분’, ‘탕수육 포함’처럼 1인분이 아니거나</span><span class="ln">짜장밥처럼 다른 요리인 메뉴는 걸러내고, 구마다 표본 수를 맞추기 위해</span><span class="ln">메뉴별로 가게를 20곳씩 추첨했습니다.</span></p>
+    <p class="mask mid gap"><span class="ln">결과적으로 모인 메뉴는 총 <mark class="hl">1,489개</mark>입니다.</span></p>
+    <div class="draw">
+      <div class="win xl2">
+        <div class="tabbar"><span class="tab on" id="exTitle"></span></div>
+        <div class="xl-head"><span>메뉴명</span><span>가격</span><span>처리</span></div>
+        <div class="xl-view"><div class="xl-body" id="exRows"></div></div>
+      </div>
+      <div class="flows">
+        <p class="fl-h">예시 · 중구 짜장면</p>
+        <ol class="flow ex" id="flowList"></ol>
+        <div class="fl-seoul">
+          <p class="fl-h">서울 전체 · 25개 구 × 3개 메뉴 × 구마다 20곳</p>
+          <ol class="flow seoul" id="flowSeoul"></ol>
+        </div>
+      </div>
+    </div>
+    <p class="chamline" id="chamLine"></p>
+  </div>
+</section>
+
+<!-- ============ 1-7 기본·변형 ============ -->
+<section class="screen p17" id="p17" aria-label="기본 메뉴와 변형 메뉴">
+  <div class="wrap">
+    <p class="mask mid"><span class="ln">같은 요리라면 새우·목살처럼 재료가 더해진 메뉴도 함께 모으고,</span><span class="ln"><mark class="hl">기본 메뉴</mark>와 <mark class="hl hl2">변형 메뉴</mark>로 나눠 표시했습니다.</span></p>
+    <div class="vgrid" id="vgrid"></div>
+    <p class="vnote" id="vnote"></p>
+  </div>
+</section>
+
+<!-- ============ 답 먼저 ============ -->
+<section class="screen data d-ans" id="secAns" aria-label="답 먼저: 만 원 이하 비율">
+  <div class="dwrap">
+    <div class="dhead"><p class="eyebrow">결론부터</p><h2 class="claimh" id="ansH"></h2></div>
+    <div class="ans" id="ansRows"></div>
+    <p class="srcnote" id="ansSrc"></p>
+  </div>
+</section>
+
+<!-- ============ 메뉴별 분포 ============ -->
+<section class="screen data d-seoul" id="secSeoul" aria-label="메뉴별 가격 분포">
+  <div class="dwrap">
+    <div class="dhead"><p class="eyebrow">메뉴별 가격 분포</p><h2 class="claimh" id="svH"></h2><p class="sub" id="svSub"></p></div>
+    <div class="sv-bar"><span class="sv-lg"><span><i class="l-in"></i>만 원 이하 가게</span><span><i class="l-h"></i>만 원 넘는 가게</span><span><i class="l-md"></i>가운데 값</span><span><i class="l-won"></i>만 원</span></span></div>
+    <div class="sv-rows" id="svRows"></div>
+    <p class="axnote" id="svAx"></p>
+    <div class="panel sv-why" id="svWhy"></div>
+  </div>
+</section>
+
+<!-- ============ Q1 동네별 차이 ============ -->
+<section class="screen data d-q1" id="secQ1" aria-label="Q1 동네별 가격 차이">
+  <div class="dwrap">
+    <div class="dhead"><p class="eyebrow">Q1 · 동네마다 값이 다를까?</p><h2 class="claimh" id="q1H"></h2><p class="sub" id="q1Sub"></p></div>
+    <div class="q1bar">
+      <span class="sv-lg"><span><i class="l-dot"></i>자치구 하나 (가운데 값)</span><span><i class="l-hol"></i>테두리 = 표본 15곳 미만</span><span><i class="l-rng"></i>가장 싼 구 ~ 가장 비싼 구</span></span>
+      <label class="sw-row">변형 메뉴 빼고 보기<input class="sw-in" type="checkbox" role="switch" id="q1Basic"><span class="sw"></span></label>
+    </div>
+    <div class="dotplot" id="q1Plot"></div>
+    <p class="q1say" id="q1Say" aria-live="polite"></p>
+    <p class="srcnote" id="q1Src"></p>
+  </div>
+</section>
+
+<!-- ============ 지도·상자그림 (직접 보기) ============ -->
+<section class="screen data d-price" id="secPrice" aria-label="우리 동네 한 끼 가격 직접 보기">
+  <div class="dwrap">
+    <div class="dhead">
+      <p class="eyebrow">직접 보기 · Q1</p>
+      <h2 class="mask sec"><span class="ln">우리 동네 한 끼는 얼마일까요?</span></h2>
+      <p class="sub">서울 25개 구의 메뉴별 가운데 값입니다. 메뉴를 고르고 구를 눌러 보세요.</p>
+    </div>
+    <div class="dgrid">
+      <div class="mapbox"><svg class="map" id="mapPrice" role="img" aria-label="서울 25개 자치구 가격 지도"></svg><div class="boxplot" id="boxPrice" hidden></div></div>
+      <aside class="side">
+        <div class="dishes" data-for="price" role="group" aria-label="메뉴"></div>
+        <div class="seg" id="viewSeg" role="group" aria-label="보기"><button data-k="map">지도</button><button data-k="box">구별 분포</button></div>
+        <div class="seg" id="unitSeg" role="group" aria-label="단위" hidden><button data-k="median">가격(원)</button><button data-k="rel">서울 대비(%)</button></div>
+        <div class="legend" id="legPrice"></div>
+        <div class="panel" id="panPrice" aria-live="polite"></div>
+        <p class="note" id="notePrice"></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Q2 직장가·핫플 ============ -->
+<section class="screen data d-q2" id="secQ2" aria-label="Q2 직장가·핫플과 가격">
+  <div class="dwrap">
+    <div class="dhead"><p class="eyebrow">Q2 · 직장인·방문객이 많은 동네일수록 비쌀까?</p><h2 class="claimh" id="q2H"></h2><p class="sub" id="q2Sub"></p></div>
+    <div class="q2def" id="q2Def"></div>
+    <div class="q2grid" id="q2Grid"></div>
+    <p class="srcnote" id="q2Src"></p>
+  </div>
+</section>
+
+<!-- ============ 산점도 (직접 보기) ============ -->
+<section class="screen data d-flow" id="secFlow" aria-label="직장가·핫플 지표와 가격 직접 보기">
+  <div class="dwrap">
+    <div class="dhead">
+      <p class="eyebrow">직접 보기 · Q2</p>
+      <h2 class="mask sec"><span class="ln">우리 동네는 어디쯤일까요?</span></h2>
+      <p class="sub">점 하나가 자치구 하나입니다. 점을 누르면 그 구가 고정되어, 메뉴·지표를 바꿔도 따라갈 수 있습니다.</p>
+    </div>
+    <div class="frow">
+      <div class="dishes inline" data-for="flow" role="group" aria-label="메뉴"></div>
+      <div class="seg" id="indSeg" role="group" aria-label="지표"></div>
+    </div>
+    <p class="idesc" id="indDesc" aria-live="polite"></p>
+    <div class="scatter" id="scatter"></div>
+    <div class="fsw">
+      <label class="sw-row">추세선<input class="sw-in" type="checkbox" role="switch" id="trendOn" checked><span class="sw"></span></label>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Q3 만 원 한 끼 ============ -->
+<section class="screen data d-q3" id="secQ3" aria-label="Q3 만 원 한 끼">
+  <div class="dwrap">
+    <div class="dhead"><p class="eyebrow">Q3 · 만 원이면 어디서든 먹을 수 있을까?</p><h2 class="claimh" id="q3H"></h2><p class="sub" id="q3Sub"></p></div>
+    <div class="q3grid">
+      <figure class="q3big"><figcaption id="q3CapA"></figcaption><svg class="smap" id="q3MapA" role="img"></svg></figure>
+      <div class="q3small">
+        <figure><figcaption id="q3CapK"></figcaption><svg class="smap" id="q3MapK" role="img"></svg></figure>
+        <figure><figcaption id="q3CapJ"></figcaption><svg class="smap" id="q3MapJ" role="img"></svg></figure>
+        <div class="q3leg" id="q3Leg"></div>
+      </div>
+    </div>
+    <p class="srcnote" id="q3Src"></p>
+  </div>
+</section>
+
+<!-- ============ 5 만 원 예산 (직접 보기) ============ -->
+<section class="screen data d-budget" id="secBudget" aria-label="내 예산으로 직접 보기">
+  <div class="dwrap">
+    <div class="dhead">
+      <p class="eyebrow">직접 보기 · Q3</p>
+      <h2 class="mask sec"><span class="ln">내 예산이면 어디서 먹을 수 있을까요?</span></h2>
+      <p class="sub">예산을 움직여 보세요. 그 돈으로 먹을 수 있는 가게가 많은 구일수록 지도가 진하게 칠해집니다.</p>
+    </div>
+    <div class="dgrid">
+      <div class="mapbox"><svg class="map" id="mapBudget" role="img" aria-label="예산별 서울 25개 자치구 지도"></svg></div>
+      <aside class="side">
+    <div class="budget">
+      <div class="bline"><output id="bVal">10,000원</output><span id="bSum"></span></div>
+      <div class="hist" id="bHist" aria-hidden="true"></div>
+      <input type="range" id="bRange" min="6000" max="20000" step="500" value="10000" aria-label="한 끼 예산">
+      <div class="ticks"><span>6,000원</span><span>1만 원</span><span>15,000원</span><span>20,000원 이상</span></div>
+      <p class="ball" id="bAll" aria-live="polite"></p>
+    </div>
+    <div class="brow">
+      <div class="dishes inline" data-for="budget" role="group" aria-label="메뉴"></div>
+      <label class="sw-row">기본 메뉴만<input class="sw-in" type="checkbox" role="switch" id="basicOnly"><span class="sw"></span></label>
+      <div class="blegend"><span><i class="sw2"></i>절반 넘는 가게에서 가능</span><span><i class="sw1"></i>일부 가게만 가능</span><span><i class="sw0"></i>표본에서 0곳</span></div>
+    </div>
+      <div class="panel" id="panBudget" aria-live="polite"></div></aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 결론 ============ -->
+<section class="screen data d-end" id="secEnd" aria-label="결론">
+  <div class="dwrap">
+    <div class="dhead"><p class="eyebrow">결론</p><h2 class="endh" id="endH"></h2><p class="endsub" id="endSub"></p></div>
+    <div class="endcards" id="endCards"></div>
+    <p class="sumnote" id="endLim"></p>
+  </div>
+</section>
+
+<!-- ============ 직접 탐색하기 ============ -->
+<section class="screen data d-exp" id="secExp" aria-label="더 자세히 보기">
+  <div class="dwrap">
+    <div class="dhead"><h2 class="claimh">더 자세히 보기</h2><p class="sub">본문에서 덜어 낸 비교와 통계 수치를 모아 두었습니다.</p></div>
+    <div class="seg" id="expSeg" role="tablist" aria-label="탐색 항목"><button data-k="gu">구 하나로 보면</button><button data-k="fr">프랜차이즈 빼면</button><button data-k="cham">참가격과 비교</button><button data-k="stat">통계 수치</button></div>
+    <div class="exp" id="expBody"></div>
+  </div>
+</section>
+
+<!-- ============ 방법·출처 ============ -->
+<section class="screen methods" id="methods"></section>
+
+<button type="button" class="totop" id="toTop" aria-label="맨 위로">↑ TOP</button>
+<nav class="toc" id="toc" aria-label="목차"><p role="button" tabindex="0" aria-expanded="false">목차</p><div class="tb"><ul><span class="mk" aria-hidden="true"></span></ul></div></nav>
+<script>/*LIBS*/</script>
+<script>window.DATA=/*DATA*/;window.TOPO=/*TOPO*/;window.IMG=/*IMG*/;</script>
+<script>/*APP*/</script>
+</body>
+</html>
