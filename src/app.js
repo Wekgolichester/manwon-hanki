@@ -335,7 +335,7 @@ const C_=(m,r='all')=>D.cells.filter(c=>c.menu===m&&c.range===r&&c.n);
   const M=Math.ceil(d3.max([...ALL,...BAS].flatMap(r=>r.cs.map(c=>Math.abs(c.v))))/10)*10;
   let P=null;
   function build(){
-    const W=el.clientWidth||900,mob=W<620,r=mob?3.6:5,step=r*2+.6;
+    const W=el.clientWidth||900,mob=W<620,r=mob?3.6:innerHeight<980?4:5,step=r*2+.6;
     // 같은 자리에 겹치는 점은 위아래로 번갈아 쌓기(벌집). 두 모드 중 가장 높이 쌓이는 줄에 맞춰 줄 높이를 고정
     const mg={l:mob?92:168,r:mob?14:30,t:30,b:46},x=d3.scaleLinear().domain([-M,M]).range([mg.l,W-mg.r]);
     const swarm=cs=>{const out=[],srt=[...cs].sort((a,b)=>a.v-b.v);srt.forEach(c=>{const px=x(c.v);let k=0,o=0;

@@ -1022,3 +1022,18 @@ i.mmd{background:#141414}i.mmn{background:#fff;border:2.5px solid var(--mink,#14
 .intro.on .t4{translate:0 0;transition:opacity .6s .3s,translate .8s .3s var(--ease)}
 @media (max-width:760px){.t4{left:6%;top:5%;font-size:2.7cqw}}
 @media (max-width:760px){.t4{top:2.6%}}
+
+/* 부연설명 글씨 +4px (12/14 요청) */
+.dhead .sub{font-size:15px!important}
+#indDesc,#notePrice,.sv-why p,.sv-cham .ct{font-size:14.5px!important}
+.scatter .note,.scatter .pstat,.bkey,#pCap,#bCap,.sv-why .hint,.sv-cham .cn,.more{font-size:14px!important}
+.vnote{font-size:16px!important}
+#bSum,#bAll,.methods li{font-size:15px!important}
+.scatter .sline{font-size:15px}
+.srcnote,.axnote,.xnote,.sumnote{font-size:14.5px}
+.chamline{font-size:16px}
+.q1say,.qt{font-size:16px}
+.q2def p{font-size:15.5px}
+.xsay{font-size:17px}
+.endsub{font-size:clamp(17px,1.05vw + 4px,20px)}
+.anum small{font-size:15px}
